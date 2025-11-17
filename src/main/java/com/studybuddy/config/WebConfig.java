@@ -18,7 +18,7 @@ public class WebConfig {
                         .allowedOrigins(
                                 "http://localhost:5173",
                                 "http://localhost:3000",
-                                "https://your-frontend.vercel.app"
+                                "https://studybuddy-chatpdf.vercel.app"
                         )
                         .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                         .allowedHeaders("*")
@@ -28,3 +28,4 @@ public class WebConfig {
         };
     }
 }
+
